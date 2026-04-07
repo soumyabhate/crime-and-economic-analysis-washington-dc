@@ -7,7 +7,16 @@
 ## 📌 Project Status
 **Framework:** Complete ✅  
 **Course:** DATA 602 – Intro to Data Analysis and Machine Learning  
-**Instructor:** Mr. Masoud Soroush  
+**Instructor:** Dr. Masoud Soroush  
+
+---
+
+## 👥 Team Meambers
+- Soumya Bhate <ms77930@umbc.edu>
+- Likith Soma Rama Reddy <wt18250@umbc.edu>
+- William Gu <wgu2@umbc.edu>
+- Rithesh Donthoju <mu11097@umbc.edu>
+- Jason Miller <jmille16@umbc.edu>
 
 ---
 
@@ -74,12 +83,8 @@ Data602-Crime-Econ-Analysis/
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── external/
-├── images/
-│   └── figures/
-└── outputs/
+    ├── raw/
+    └── processed
 ```
 
 ---
@@ -172,7 +177,7 @@ jupyter notebook
 
 ## 🙏 Acknowledgements
 
-- **Mr. Masoud Soroush**  
+- **Dr. Masoud Soroush**  
   For guidance and support throughout DATA 602  
 
 - **UMBC**  
@@ -180,6 +185,7 @@ jupyter notebook
 
 - Open-source community  
   (scikit-learn, GeoPandas, XGBoost, etc.)
+
 
 ---
 
