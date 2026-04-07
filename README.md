@@ -1,39 +1,71 @@
-# Data 602 SP25 Team 5 – Crime and Economic Analysis Project
+# 📊 Washington D.C. Crime & Economic Analysis 🏙️
 
-Prepared for **DATA 602 – Intro to Data Analysis and Machine Learning**  
-Instructor: **Mr. Masoud Soroush**
+> *A data-driven machine learning project analyzing crime patterns in Washington D.C. using socioeconomic and housing indicators.*
 
-## Project Summary
+---
 
-This project studies the relationship between **crime patterns in Washington, D.C. during 2024** and a set of **economic, demographic, and housing-related indicators**. The notebook combines data cleaning, imputation, exploratory analysis, geospatial visualization, feature engineering, and machine learning to better understand how neighborhood-level conditions relate to crime trends.
+## 📌 Project Status
+**Framework:** Complete ✅  
+**Course:** DATA 602 – Intro to Data Analysis and Machine Learning  
+**Instructor:** Mr. Masoud Soroush  
 
-The workflow in the notebook includes:
+---
 
-- cleaning and standardizing raw crime data
-- handling missing values and join keys
-- exploratory data analysis and visualization
-- merging crime records with economic and demographic context
-- geospatial mapping using census tract and point geometry data
-- feature engineering for housing value, housing age, and cost burden variables
-- classification modeling using baseline and advanced models
-- class balancing with SMOTE
-- model evaluation using accuracy, ROC-AUC, confusion matrices, and classification reports
+## ✨ Overview
 
-## Main Libraries Used
+This project explores **crime patterns in Washington D.C. (2024)** and investigates how they relate to **economic, demographic, and housing characteristics** across neighborhoods.
 
-- geopandas
-- imbalanced-learn
-- matplotlib
-- numpy
-- pandas
-- seaborn
-- shapely
-- scikit-learn
-- torch
-- tqdm
-- xgboost
+The goal is to:
+- uncover meaningful patterns in crime data  
+- understand the role of socioeconomic factors  
+- build predictive machine learning models  
 
-## Suggested GitHub Repository Structure
+This project combines **data analysis, geospatial visualization, and machine learning** to generate insights that can support urban planning and policy decisions.
+
+---
+
+## 🚀 Key Features
+
+### 📊 Data Cleaning & Integration
+- Processed raw crime datasets and census-based socioeconomic data  
+- Handled missing values and inconsistencies  
+- Merged multiple datasets into a unified analytical dataset  
+
+### 🧠 Feature Engineering
+- Created **housing value categories (Low / Medium / High)**  
+- Engineered **housing age and cost burden features**  
+- Developed meaningful variables for modeling  
+
+### 📈 Exploratory Data Analysis (EDA)
+- Crime distribution across categories  
+- Temporal trends (monthly / seasonal patterns)  
+- Geographic crime concentration  
+- Violent vs non-violent crime comparisons  
+
+### 🗺️ Geospatial Analysis
+- Mapped crime incidents using **GeoPandas**  
+- Integrated census tract-level data  
+- Visualized spatial crime clusters  
+
+### 🤖 Machine Learning Models
+- Logistic Regression  
+- Random Forest  
+- XGBoost  
+- Neural Networks (PyTorch)  
+
+### ⚖️ Class Imbalance Handling
+- Applied **SMOTE (imbalanced-learn)**  
+- Improved model performance on minority classes  
+
+### 📉 Model Evaluation
+- Accuracy  
+- ROC-AUC  
+- Confusion Matrix  
+- Classification Report  
+
+---
+
+## 📁 Project Structure
 
 ```text
 Data602-Crime-Econ-Analysis/
@@ -50,69 +82,107 @@ Data602-Crime-Econ-Analysis/
 └── outputs/
 ```
 
-## Files You Should Upload to GitHub
+---
 
-### Must upload
-- `Data602_SP25_Team5_Crime_Econ_Analysis_Final V3.ipynb`
-- `README.md`
-- `requirements.txt`
-- `.gitignore`
+## 📂 Dataset Files
 
-### Data files referenced in the notebook
-- `ACS_5-Year_Demographic_Characteristics_DC_Census_Tract.shp`
-- `CPIAUCSL.csv`
-- `Crime_Incidents_2024_CLEANED.csv`
-- `Crime_Incidents_in_2024.csv`
-- `cleaned_crime.csv`
-- `dp_02.csv`
-- `dp_03.csv`
-- `dp_04.csv`
-- `team5_enriched_dataset.csv`
+The project uses multiple datasets, including:
 
-If you upload the shapefile, also upload its companion files such as `.dbf`, `.shx`, `.prj`, and `.cpg`.
+- Crime data (Washington D.C. 2024)  
+- Economic indicators (Census data)  
+- Housing data  
+- CPI (inflation indicators)  
 
-## Setup Instructions
+⚠️ If uploading to GitHub:
+- Include sample datasets if files are large  
+- For shapefiles, include:
+  .shp, .dbf, .shx, .prj, .cpg  
 
-### Create a virtual environment
+---
 
-#### Windows PowerShell
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+## 🛠️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+```bash
+git clone <your-repo-link>
+cd Data602-Crime-Econ-Analysis
 ```
 
-#### Windows CMD
-```cmd
+### 2️⃣ Create Virtual Environment
+```bash
 python -m venv venv
 venv\Scripts\activate
-pip install -r requirements.txt
 ```
 
-#### macOS / Linux
+### 3️⃣ Install Dependencies
 ```bash
-python3 -m venv venv
-source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Running the Project
+### 4️⃣ Run the Project
+```bash
+jupyter notebook
+```
 
-1. Clone the repository
-2. Create and activate a virtual environment
-3. Install dependencies
-4. Open the notebook in Jupyter, JupyterLab, or VS Code
-5. Run all cells from top to bottom
+---
 
-## Project Highlights
+## 🧪 Technologies Used
 
-- data cleaning and preprocessing
-- exploratory data analysis
-- geospatial analysis
-- feature engineering
-- machine learning with multiple models
-- model evaluation and comparison
+- Python  
+- Pandas & NumPy  
+- Matplotlib & Seaborn  
+- GeoPandas & Shapely  
+- Scikit-learn  
+- XGBoost  
+- Imbalanced-learn (SMOTE)  
+- PyTorch  
+- tqdm  
 
-## Acknowledgment
+---
 
-This project was completed for **DATA 602 – Intro to Data Analysis and Machine Learning** under **Mr. Masoud Soroush**.
+## 🔍 Key Insights (Example)
+
+- Crime patterns vary significantly across neighborhoods  
+- Socioeconomic indicators influence crime distribution  
+- Housing-related features improve predictive modeling  
+- Class imbalance is a critical challenge in crime prediction  
+
+---
+
+## 🐛 Challenges & Solutions
+
+| Challenge | Solution |
+|----------|--------|
+| Missing data | Imputation & cleaning strategies |
+| Class imbalance | SMOTE |
+| Data merging issues | Standardized join keys |
+| Geospatial complexity | GeoPandas integration |
+| Model overfitting | Cross-validation & tuning |
+
+---
+
+## 📊 Sample Output
+
+- Crime distribution plots  
+- Heatmaps & geospatial maps  
+- model evaluation metrics  
+- feature importance analysis  
+
+---
+
+## 🙏 Acknowledgements
+
+- **Mr. Masoud Soroush**  
+  For guidance and support throughout DATA 602  
+
+- **UMBC**  
+  For providing the academic environment  
+
+- Open-source community  
+  (scikit-learn, GeoPandas, XGBoost, etc.)
+
+---
+
+## 🌱 Final Note
+
+> This project demonstrates how **data science and machine learning** can be applied to real-world urban problems, combining technical rigor with meaningful societal insights.
