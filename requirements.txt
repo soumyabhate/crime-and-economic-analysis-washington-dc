@@ -1,0 +1,14 @@
+geopandas
+imbalanced-learn
+matplotlib
+numpy
+pandas
+seaborn
+shapely
+scikit-learn
+torch
+tqdm
+xgboost
+jupyter
+notebook
+ipykernel
